@@ -11,14 +11,14 @@
 #
 # The app is signed + notarized, so it installs without quarantine prompts.
 cask "prettify" do
-  version "0.18.0"
+  version "0.19.0"
 
   on_arm do
-    sha256 "0538a3477db199e62d09a6e1b96c3db4a30e62b6f730f04e6e9e04eb746edda5"
+    sha256 "3fee86d01ff48824fefa1f9a338d2341ccbb5547e2aad1e4c0563186bd61adee"
     url "https://github.com/alexitaylor/prettify-releases/releases/download/v#{version}/Prettify_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "5c2d0edd20da5fda15e79453dcd337f6cd0989265312c075c73c32b2e9a7d7de"
+    sha256 "dbfba6f19b1f949e33f518f06569418ac0a20f700cf66818148b2e2d37d2ae64"
     url "https://github.com/alexitaylor/prettify-releases/releases/download/v#{version}/Prettify_#{version}_x64.dmg"
   end
 

@@ -4,8 +4,8 @@
 # Users install with:
 #   brew install --cask alexitaylor/tap/pacer
 cask "pacer" do
-  version "0.1.0-202610300744"
-  sha256 "196ade87557cdcf5884df77c4937703945fc80cd686ad2360cba91e8d9f4027b"
+  version "0.1.0-202612170605"
+  sha256 "88c6b6ab0fd3e65a01e5a39e3b8325b91d50692330356e9887e1605812897923"
 
   url "https://github.com/alexitaylor/pacer-releases/releases/download/v#{version}/Pacer.zip"
   name "Pacer"
